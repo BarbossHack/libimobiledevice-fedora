@@ -1,6 +1,6 @@
 # libimobiledevice-fedora
 
-A Dockerfile to build [libimobiledevice](https://github.com/libimobiledevice) for Fedora
+A Dockerfile to build latest [libimobiledevice](https://github.com/libimobiledevice) for Fedora
 
 ## Usage
 

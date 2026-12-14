@@ -1,6 +1,6 @@
 .PHONY=build usbmuxd clean
 
-FEDORA_VERSION := 44
+FEDORA_VERSION:=44
 
 all: build
 
@@ -14,6 +14,7 @@ build: clean
 	@ln -s libzip.so.5.5 ./dist/usr/local/lib/libzip.so
 
 usbmuxd:
+	@-sudo systemctl stop fwupd
 	@-sudo systemctl stop usbmuxd
 	@-sudo pkill usbmuxd
 	@sudo rm -f /var/run/usbmuxd.pid /var/run/usbmuxd
